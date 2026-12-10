@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/lola-lockup-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/lola-lockup-light.svg">
-  <img src="../assets/lola-lockup-light.svg" width="340" alt="Lola IA">
-</picture>
+<img src="https://raw.githubusercontent.com/Lola-IA/.github/main/assets/lola-lockup-profile.png" width="340" alt="Lola IA">
 
 # Intelligence with judgment.
 
