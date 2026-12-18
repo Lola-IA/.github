@@ -1,6 +1,8 @@
 # Lola IA — Official organization profile
 
-Public institutional presentation of Lola IA.
+Public institutional presentation of Lola IA, an independent AI research and development initiative from Argentina.
+
+**Official website:** [lolaia.com.ar](https://lolaia.com.ar/es/) — platform vision, research, target architecture and development status.
 
 - [Español](profile/README.md)
 - [English](profile/README.en.md)

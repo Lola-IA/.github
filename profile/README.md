@@ -2,82 +2,87 @@
 
 <img src="https://raw.githubusercontent.com/Lola-IA/.github/main/assets/lola-lockup-profile.png" width="340" alt="Lola IA">
 
-# Inteligencia con criterio.
+# Lola IA — Inteligencia con criterio.
 
 **Pensar. Resolver. Verificar.**
 
-Independent AI · Local-first by design · Human-centered intelligence
+Inteligencia artificial independiente · Arquitectura local-first · Control humano
 
 Argentina · Visión internacional
 
-[Español](README.md) · [English](README.en.md)
+**[Conocé nuestra plataforma y visión tecnológica](https://lolaia.com.ar/es/)**
+
+[Español](https://github.com/Lola-IA/.github/blob/main/profile/README.md) · [English](https://github.com/Lola-IA/.github/blob/main/profile/README.en.md)
 
 </div>
 
 ---
 
-## Una nueva perspectiva sobre la inteligencia artificial
+## Quiénes somos
 
-**Lola IA** es una iniciativa argentina de investigación y desarrollo en inteligencia artificial, concebida para evolucionar hacia una empresa tecnológica de alcance internacional.
+**Lola IA** es una iniciativa argentina de investigación y desarrollo que trabaja en la construcción de una plataforma independiente de inteligencia artificial. Nace con una convicción: la inteligencia debe ayudar a las personas a comprender mejor los problemas, tomar decisiones informadas y obtener resultados que puedan comprobarse.
 
-Nuestra propuesta es construir inteligencia útil, confiable e independiente que amplíe las capacidades humanas sin comprometer la privacidad, la autonomía ni el control sobre los datos. Comenzamos con un foco en ingeniería de software y proyectamos ampliar nuestras soluciones hacia personas, desarrolladores y organizaciones.
+Nuestra primera especialidad es la **ingeniería de software asistida por IA**. Diseñamos una arquitectura capaz de coordinar modelos, conocimiento y herramientas dentro de límites explícitos, con una orientación local-first y con la posibilidad de evolucionar hacia soluciones para personas, desarrolladores y organizaciones.
 
-*An independent AI initiative from Argentina, with a global vision. Our focus is useful, verifiable intelligence, privacy and human control. [Read our full English profile](README.en.md).*
+No buscamos reemplazar el criterio humano, sino potenciarlo. La autonomía de un sistema nunca debería confundirse con autoridad ilimitada.
 
-## La identidad de LOLA
+## Qué significa LOLA
 
-**L**ocal · **O**rchestration · **L**earning · **A**rchitecture
+**LOLA — Local Orchestration & Learning Architecture** (Arquitectura local de orquestación y aprendizaje). IA significa Inteligencia Artificial.
 
-*Local Orchestration & Learning Architecture* — Arquitectura local de orquestación y aprendizaje.
+| Pilar | Nuestra dirección tecnológica |
+| :--- | :--- |
+| **L — Local** | Priorizar el control de los datos y la capacidad de operar cerca del usuario. |
+| **O — Orchestration** | Coordinar modelos y herramientas mediante contratos y permisos definidos. |
+| **L — Learning** | Aprender de información autorizada, con evaluación y supervisión. |
+| **A — Architecture** | Construir componentes independientes, extensibles y diseñados para evolucionar. |
 
-La expansión propuesta del nombre representa cuatro dimensiones de nuestra visión tecnológica: independencia local, coordinación inteligente, aprendizaje responsable y diseño evolutivo. IA significa Inteligencia Artificial.
+## Nuestra visión tecnológica
+
+El diseño de Lola IA separa la capacidad de razonar de la autorización y la ejecución. Un modelo puede sugerir un camino, pero la política del sistema determina qué acciones son admisibles y bajo qué condiciones.
+
+| Área de desarrollo | Objetivo |
+| :--- | :--- |
+| Ingeniería de software | Asistencia para analizar, planificar, implementar y verificar cambios. |
+| Conocimiento persistente | Recuperación de información y memoria contextual con procedencia. |
+| Orquestación de inteligencia | Integración de modelos locales y proveedores intercambiables. |
+| Aprendizaje responsable | Investigación sobre datos autorizados, adaptación y evaluación controlada. |
+| Calidad y seguridad | Evidencias reproducibles, privacidad, límites de ejecución y supervisión humana. |
+
+Estas son capacidades objetivo de la plataforma independiente, sujetas a implementación y validación. La arquitectura, la investigación y el plan de evolución se presentan con mayor detalle en nuestro [sitio institucional](https://lolaia.com.ar/es/).
 
 ## Propósito, misión y visión
 
-**Propósito.** Hacer que la inteligencia artificial sea una herramienta útil, confiable y accesible para resolver problemas reales, sin que las personas y las organizaciones pierdan control sobre sus decisiones, sus datos y su tecnología.
+- **Propósito:** contribuir a que la inteligencia artificial resuelva problemas reales sin quitar a las personas el control sobre sus decisiones, información o tecnología.
+- **Misión:** desarrollar sistemas de IA útiles, seguros, eficientes y extensibles, basados en conocimiento, automatización responsable y resultados verificables.
+- **Visión:** construir desde Argentina una empresa tecnológica de alcance internacional, reconocida por su rigor técnico, independencia, innovación responsable y confianza.
 
-**Misión.** Desarrollar soluciones de inteligencia artificial independientes, seguras, eficientes y extensibles que potencien las capacidades de las personas, los desarrolladores y las organizaciones mediante conocimiento, automatización responsable y resultados verificables.
-
-**Visión.** Construir desde Argentina una empresa tecnológica de alcance internacional, reconocida por la calidad de su inteligencia artificial, la independencia de su plataforma, la innovación científica responsable y la confianza que genera en usuarios, desarrolladores y organizaciones.
-
-## Áreas de enfoque
-
-| Ingeniería e inteligencia artificial | Investigación e innovación |
-| :--- | :--- |
-| Asistencia inteligente para ingeniería de software. | Aprendizaje y adaptación responsables. |
-| Integración de inteligencia en aplicaciones y servicios. | Evaluación reproducible y calidad de resultados. |
-| Experiencias centradas en las personas. | Evolución sostenible de capacidades. |
-| Soluciones orientadas a privacidad e independencia. | Seguridad, eficiencia y control humano. |
-
-Estas son líneas de enfoque previstas, no productos actualmente disponibles.
-
-## Nuestros valores
+## Nuestros principios
 
 | Principio | Compromiso |
 | :--- | :--- |
-| Integridad y honestidad | Comunicar con transparencia y respaldar las afirmaciones con evidencia. |
-| Excelencia | Priorizar calidad, fiabilidad y accesibilidad. |
-| Innovación responsable | Investigar con rigor, propósito y límites claros. |
-| Autonomía humana | Mantener a las personas al mando. |
-| Privacidad y seguridad | Proteger información y decisiones desde el diseño. |
-| Simplicidad y eficiencia | Resolver problemas sin complejidad innecesaria. |
-| Aprendizaje permanente | Escuchar, evaluar y mejorar continuamente. |
-| Respeto e inclusión | Diseñar y colaborar de forma equitativa. |
-| Responsabilidad | Asumir las consecuencias de las decisiones. |
-| Orientación al cliente | Crear valor real sin dependencia artificial. |
+| Integridad y transparencia | Distinguir lo comprobado de lo proyectado. |
+| Autonomía humana | Mantener a las personas al mando de las decisiones. |
+| Privacidad y seguridad | Diseñar con límites y protección de información desde el origen. |
+| Excelencia y simplicidad | Priorizar soluciones fiables, accesibles y sin complejidad innecesaria. |
+| Aprendizaje e innovación responsable | Escuchar, investigar, evaluar y mejorar continuamente. |
+| Respeto, inclusión y responsabilidad | Diseñar y colaborar equitativamente; asumir las consecuencias de nuestras decisiones. |
+| Orientación al valor | Crear resultados útiles sin dependencia artificial. |
 
-## Dirección ejecutiva
+## Estado actual
+
+Lola IA se encuentra en desarrollo. Su arquitectura objetivo y su programa de investigación están definidos, con avances sujetos a criterios de aceptación y pruebas. La plataforma independiente todavía no tiene una versión pública estable ni disponibilidad comercial anunciada.
+
+[ArmoTuSitio IDE](https://github.com/Drako01/armotusitio-ide) es un producto existente que integra un Harness de ingeniería denominado Lola y constituye el primer cliente previsto de la futura plataforma independiente. Sus capacidades actuales se documentan en su propio repositorio; no deben confundirse con la totalidad de las capacidades objetivo de Lola IA.
+
+La organización en GitHub representa esta iniciativa tecnológica propietaria; no implica por sí misma una sociedad constituida, clientes, certificaciones o productos comerciales lanzados. El código y la documentación interna permanecen privados.
+
+## Dirección
 
 **[Alejandro Daniel Di Stefano](https://github.com/Drako01)**  
 Fundador · CEO designado de la futura empresa
 
 Visión estratégica, dirección de producto y evolución tecnológica.
-
-## Nuestro compromiso
-
-La inteligencia artificial debe estar al servicio de las personas. Aspiramos a desarrollar tecnología con privacidad desde el diseño, control humano, seguridad y resultados comprobables. Las capacidades se comunicarán a medida que puedan demostrarse.
-
-**Etapa actual:** planificación y preparación de investigación y desarrollo. Lola IA es una iniciativa tecnológica propietaria; la organización en GitHub no implica constitución jurídica, productos lanzados, clientes ni certificaciones. La tecnología y la documentación interna permanecen privadas.
 
 ---
 
@@ -85,7 +90,7 @@ La inteligencia artificial debe estar al servicio de las personas. Aspiramos a d
 
 **Lola IA · Inteligencia con criterio.**
 
-[Identidad visual](../assets/lola-social-card.svg) · [Fundador](https://github.com/Drako01) · [Organización](https://github.com/Lola-IA)
+[Sitio oficial](https://lolaia.com.ar/es/) · [Identidad visual](https://github.com/Lola-IA/.github/blob/main/assets/lola-social-card.svg) · [Fundador](https://github.com/Drako01)
 
 © 2026 Alejandro Daniel Di Stefano. Todos los derechos reservados sobre los materiales originales.
 
